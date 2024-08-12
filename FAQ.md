@@ -1,4 +1,7 @@
 # Veelgestelde Vragen (FAQ): 
+
+Hieronder vindt u enkele veelgestelde vragen met hun antwoorden ;)
+
 ## Wat moet ik doen als een knop niet reageert?
 
 Controleer de aansluiting op de MCP23017 en de instellingen in config.py.
