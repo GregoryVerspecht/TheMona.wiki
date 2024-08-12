@@ -7,3 +7,4 @@ Welkom bij de TheMona wiki! Dit project is een interactief en uitbreidbaar drank
 * [Design](https://github.com/GregoryVerspecht/TheMona/wiki/design)
 * [Code](https://github.com/GregoryVerspecht/TheMona/wiki/code)
 * [Gebruikershandleiding](https://github.com/GregoryVerspecht/TheMona/wiki/gebruikershandleiding)
+* [FAQ](https://github.com/GregoryVerspecht/TheMona/wiki/FAQ)
