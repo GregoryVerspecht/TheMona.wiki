@@ -2,8 +2,8 @@ Welkom bij de TheMona wiki! Dit project is een interactief en uitbreidbaar drank
 
 ## Inhoudsopgave:
 
-### * [Doelstellingen](https://github.com/GregoryVerspecht/TheMona/wiki/doelstellingen)
-### * [Materiaal](https://github.com/GregoryVerspecht/TheMona/wiki/materiaal)
-### * [Design](https://github.com/GregoryVerspecht/TheMona/wiki/design)
-### * [Code](https://github.com/GregoryVerspecht/TheMona/wiki/code)
-### * [Gebruikershandleiding](https://github.com/GregoryVerspecht/TheMona/wiki/gebruikershandleiding)
+* [Doelstellingen](https://github.com/GregoryVerspecht/TheMona/wiki/doelstellingen)
+* [Materiaal](https://github.com/GregoryVerspecht/TheMona/wiki/materiaal)
+* [Design](https://github.com/GregoryVerspecht/TheMona/wiki/design)
+* [Code](https://github.com/GregoryVerspecht/TheMona/wiki/code)
+* [Gebruikershandleiding](https://github.com/GregoryVerspecht/TheMona/wiki/gebruikershandleiding)
