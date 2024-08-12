@@ -2,7 +2,7 @@ Welkom bij de TheMona wiki! Dit project is een interactief en uitbreidbaar drank
 
 ## Inhoudsopgave:
 
-1. [Doelstellingen](https://github.com/GregoryVerspecht/TheMona/wiki/doelstellingen)
+1. [Doelstellingen](https://github.com/GregoryVerspecht/TheMona/wiki/1. Doelstellingen)
 1. [Materiaal](https://github.com/GregoryVerspecht/TheMona/wiki/materiaal)
 1. [Design](https://github.com/GregoryVerspecht/TheMona/wiki/design)
 1. [Code](https://github.com/GregoryVerspecht/TheMona/wiki/code)
