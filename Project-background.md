@@ -30,4 +30,4 @@ As this project evolves, the goal is to continue improving and adding new featur
 
 Thank you for being a part of this journey!
 
-Gregory
+Gregory ❤️ 
