@@ -1,10 +1,17 @@
-Welkom bij de TheMona wiki! Dit project is een interactief en uitbreidbaar drankspel gebouwd met de Raspberry Pi. Hier vind je alle informatie die je nodig hebt om het project te begrijpen, op te zetten en uit te breiden.
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/9c711575-c043-466c-b1a0-3121b62681b2" alt="the_mona_concept1" width="500">
+</div>
 
-## Inhoudsopgave:
 
-1. [Doelstellingen](https://github.com/GregoryVerspecht/TheMona/wiki/1.-Doelstellingen)
-1. [Materiaal](https://github.com/GregoryVerspecht/TheMona/wiki/2.-Materiaal)
+# The Mona
+
+**The Mona** is an interactive and expandable drinking game built with the Raspberry Pi. Whether you're at a party or just hanging out with friends, The Mona adds a unique twist to your gatherings. Featuring robust, illuminated buttons, the game offers various playful challenges that are easy to expand with new features. It's designed to be portable and customizable, so you can tweak the game options and rules to fit any occasion.
+
+## Table of Contents:
+
+1. [Objectives](https://github.com/GregoryVerspecht/TheMona/wiki/1.-Objectives)
+1. [Materials](https://github.com/GregoryVerspecht/TheMona/wiki/2.-Materials)
 1. [Design](https://github.com/GregoryVerspecht/TheMona/wiki/3.-Design)
 1. [Code](https://github.com/GregoryVerspecht/TheMona/wiki/4.-Code)
-1. [Gebruikershandleiding](https://github.com/GregoryVerspecht/TheMona/wiki/5.-Gebruikershandleiding)
+1. [User Manual](https://github.com/GregoryVerspecht/TheMona/wiki/5.-User-Manual)
 1. [FAQ](https://github.com/GregoryVerspecht/TheMona/wiki/6.-FAQ)
