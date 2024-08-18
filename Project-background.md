@@ -2,7 +2,7 @@
   <img src="https://github.com/user-attachments/assets/9c711575-c043-466c-b1a0-3121b62681b2" alt="the_mona_concept1" width="500">
 </div>
 
-# Project Background
+# Project "The Mona" background
 
 ## Inspiration and Motivation
 
