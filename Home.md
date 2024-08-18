@@ -15,4 +15,4 @@
 1. [Code](https://github.com/GregoryVerspecht/TheMona/wiki/4.-Code)
 1. [User Manual](https://github.com/GregoryVerspecht/TheMona/wiki/5.-User-Manual)
 1. [FAQ](https://github.com/GregoryVerspecht/TheMona/wiki/6.-FAQ)
-1. [Project Background](https://github.com/GregoryVerspecht/TheMona/wiki/69.-Project-background)
+1. [Project Background](https://github.com/GregoryVerspecht/TheMona/wiki/Project-background)
